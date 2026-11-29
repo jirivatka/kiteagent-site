@@ -5,13 +5,13 @@
   --muted: #5c6270;
   --line: #e3e6ec;
   --bg: #ffffff;
-  --accent: #2f6df6;
+  --accent: #c2401f;
   --surface: #f7f8fa;
 }
 @media (prefers-color-scheme: dark) {
   :root {
     --ink: #e9ecf2; --muted: #9aa2b1; --line: #262a33;
-    --bg: #0f1115; --accent: #6f9bff; --surface: #161920;
+    --bg: #0f1115; --accent: #fb7c50; --surface: #161920;
   }
 }
 * { box-sizing: border-box; }
@@ -305,6 +305,12 @@ pre code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
   text-decoration: none;
 }
 .download:hover { opacity: .92; }
+/* The app's coral. Light mode uses a darker step under white text (5.2:1);
+   dark mode uses the bright one under the page colour (7.3:1), because white
+   on it would fail. */
+@media (prefers-color-scheme: dark) {
+  .download { color: var(--bg); }
+}
 .meta { font-size: .82rem; opacity: .7; }
 .meta code { font-size: .78rem; word-break: break-all; }
 
@@ -645,4 +651,62 @@ button:disabled { opacity: .6; cursor: default; }
   max-width: 32rem;
   font-size: .9rem;
   color: var(--muted);
+}
+
+/* ---- Home page ----------------------------------------------------------
+   Wider than the reading pages so the app can sit beside the words; running
+   text goes back to the reading width inside .prose. */
+.home header .wrap, .home footer .wrap, .home main.wrap { max-width: 66rem; }
+.prose { max-width: 43.5rem; margin-inline: auto; }
+.intro {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 3.5rem;
+  align-items: center;
+  margin: .5rem 0 2.75rem;
+}
+.intro h1 { font-size: clamp(2.15rem, 5.6vw, 3.5rem); line-height: 1.08; letter-spacing: -.028em; margin: 0 0 .9rem; text-wrap: balance; }
+.intro .lede { font-size: 1.1rem; margin: 0 0 1.5rem; max-width: 33rem; text-wrap: pretty; }
+.intro .cta { justify-content: flex-start; margin: 0; }
+.price { margin: .9rem 0 .2rem; font-weight: 600; font-size: .98rem; text-wrap: balance; }
+.intro-small { margin: 0; color: var(--muted); font-size: .9rem; }
+.intro-shot { justify-self: center; width: min(100%, 25rem); padding: 7px; border-radius: 44px; }
+.intro-shot img { aspect-ratio: 900 / 1240; object-fit: cover; object-position: top; border-radius: 37px; }
+.paths {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+  border-block: 1px solid var(--line);
+  padding: 1.5rem 0;
+  margin: 0 0 3rem;
+}
+.paths h2 { margin: 0 0 .35rem; }
+.paths p { margin: 0; font-size: .95rem; color: var(--muted); }
+.proofs { max-width: 54rem; margin: 1rem auto 0; }
+.proof { display: grid; grid-template-columns: 20rem 1fr; gap: 3rem; align-items: center; margin: 0 0 3rem; }
+.proof:nth-of-type(even) { grid-template-columns: 1fr 20rem; }
+.proof:nth-of-type(even) .shot { order: 2; }
+.proof .shot { padding: 6px; border-radius: 34px; }
+.proof .shot img { aspect-ratio: 900 / 1200; object-fit: cover; object-position: top; border-radius: 28px; }
+.proof h2 { margin: 0 0 .5rem; font-size: 1.35rem; }
+.proof p { margin: 0; }
+.proofs .shots-hint { margin: 0 0 1rem; }
+.ipad { margin: 2.25rem auto; max-width: 36rem; }
+.ipad .device img { aspect-ratio: 1050 / 640; object-fit: cover; object-position: top; }
+.ipad figcaption { text-align: center; color: var(--muted); font-size: .92rem; margin-top: .8rem; }
+@media (max-width: 760px) {
+  .home main.wrap { padding-top: 1.4rem; }
+  .intro { grid-template-columns: 1fr; gap: 1.6rem; margin-top: 0; }
+  .intro-shot { width: 100%; max-width: 22.5rem; }
+  .intro-shot img { aspect-ratio: 1; }
+  .paths { grid-template-columns: 1fr; gap: 1.2rem; }
+  .proof, .proof:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
+  .proof:nth-of-type(even) .shot { order: 0; }
+  .proof .shot { justify-self: center; width: 100%; max-width: 20rem; }
+}
+@media (max-width: 520px) {
+  .intro .cta { flex-direction: column; }
+  .intro .cta a { width: 100%; max-width: none; text-align: center; }
+  /* Two links stay in the phone header; Helper and Privacy are in the footer. */
+  nav a.wide { display: none; }
 }

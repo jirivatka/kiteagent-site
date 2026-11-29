@@ -55,34 +55,53 @@
   "publisher": { "@type": "Organization", "name": "RedPixl s.r.o." }
 }
 </script>
-<link rel="stylesheet" href="style.css?v=2d63e898">
+<link rel="stylesheet" href="style.css?v=c2b7b69f">
 </head>
-<body>
+<body class="home">
 <header><div class="wrap">
   <a class="mark" href="/"><img src="/icon-96.png" alt="" width="28" height="28">Kite Agent</a>
-  <nav><a href="/manual.html">Manual</a><a href="/download.html">Helper</a><a href="/support.html">Support</a><a href="/privacy.html">Privacy</a></nav>
+  <nav><a href="/manual.html">Manual</a><a class="wide" href="/download.html">Helper</a><a href="/support.html">Support</a><a class="wide" href="/privacy.html">Privacy</a></nav>
 </div></header>
 
 <main class="wrap">
-<div class="hero">
-  <p class="status"><span class="dot" aria-hidden="true"></span>On iPhone, iPad and Android</p>
-  <h1>Your models, your machine, your phone.</h1>
-  <p class="lede">Kite talks to <strong>any OpenAI-compatible endpoint</strong> with your own key — OpenRouter, Groq, Together, or a model running on your own Mac through Ollama or LM Studio. No account, no subscription, nothing of yours passing through us.</p>
-  <p class="cta">
-    <a class="download" href="https://apps.apple.com/app/id6800348182">Get it on the App Store</a>
-    <a class="download" href="https://play.google.com/store/apps/details?id=app.kiteagent.kite">Get it on Google Play</a>
-    <a class="ghost" href="/updates.html">Get emailed about new releases</a>
-    <a class="ghost" href="/manual.html">Read the manual</a>
-  </p>
-  <p class="hero-note">And if you run the <strong>Hermes</strong> agent, Kite brings its tools, memory and your files with it — the part no other chat client can do.</p>
-</div>
+<section class="intro">
+  <div>
+    <h1>Your own agent, on your phone.</h1>
+    <p class="lede">With <strong>Hermes</strong> from Nous Research, it runs commands on your own machine and Kite shows you what it ran. No agent? Chat with any model using your own key.</p>
+    <p class="cta">
+      <a class="download" href="https://apps.apple.com/app/id6800348182">Get it on the App Store</a>
+      <a class="download" href="https://play.google.com/store/apps/details?id=app.kiteagent.kite">Get it on Google Play</a>
+    </p>
+    <p class="price">Free for 14 days, then $24.99&nbsp;once. No&nbsp;subscription.</p>
+    <p class="intro-small">iPhone, iPad and Android 8 or newer. <a href="/manual.html">Read the manual</a> or <a href="/updates.html">get release emails</a>.</p>
+  </div>
+  <a class="shot device intro-shot" href="/screens/full/tools.png" data-caption="Every command, kept">
+    <img src="/screens/full/tools.png" alt="Kite on iPhone, showing the command the agent ran and its answer" width="900" height="1956">
+  </a>
+</section>
 
+<section class="paths" aria-label="Three ways to use Kite">
+  <div>
+    <h2>A hosted model</h2>
+    <p>An API key from <a href="https://openrouter.ai">OpenRouter</a>, Groq, Together, Nous Portal or another OpenAI-compatible provider.</p>
+  </div>
+  <div>
+    <h2>A model on your computer</h2>
+    <p><a href="https://ollama.com">Ollama</a> or LM Studio, with no key. Add <a href="https://tailscale.com/download">Tailscale</a> to reach it away from home.</p>
+  </div>
+  <div>
+    <h2>Your own agent</h2>
+    <p>The <a href="https://github.com/NousResearch/hermes-agent">Hermes agent</a> and <a href="/download.html">Kite Helper</a> on your machine, so your phone never holds the agent's key. Add Tailscale away from home, and always for a server.</p>
+  </div>
+</section>
+
+<div class="prose">
 <!-- Launch film. Self-hosted on purpose: a YouTube embed would put a third-party
      script and cookies on a page whose privacy policy says there are none.
      preload="none" so nobody downloads 2 MB without pressing play. The film's
-     last scene carries the same status pill as the hero above ("On iPhone, iPad
-     and Android"). If the status changes again, change both — the film's source
-     is brag-output/ in the private Kite repo (the pill is s7-pill in its generator). -->
+     last scene carries a status pill ("On iPhone, iPad and Android"); the page
+     says the same under the store buttons. If the status changes, change both —
+     the film's source is brag-output/ in the private Kite repo (s7-pill). -->
 <figure class="film">
   <video controls preload="none" playsinline width="1920" height="1080" poster="/video/kite-agent-poster.jpg">
     <source src="/video/kite-agent.mp4" type="video/mp4">
@@ -91,61 +110,50 @@
   <figcaption>Kite in forty seconds.</figcaption>
 </figure>
 
-<!-- The pair, before the grid. Two jobs at once: it shows the one screen no
-     other client can show — the commands the agent actually ran — and it says
-     "iPad" without a sentence, which the page never managed to say at all. -->
-<div class="pair">
-  <div class="device device-pad">
-    <img src="/screens/ipad/tools.png" alt="Kite on iPad, showing the agent's commands and its answer" width="1050" height="1400" loading="lazy">
+</div>
+
+<section class="proofs">
+<div class="proof">
+  <a class="shot device" href="/screens/full/list.png" data-caption="Wherever a conversation started"><img src="/screens/full/list.png" alt="The conversation list grouped by day, each row badged with where it began" width="900" height="1956" loading="lazy"></a>
+  <div>
+    <h2>Pick up where you left off</h2>
+    <p>Conversations are shared with your desktop, your terminal and anything else that talks to your agent, and you can search all of them.</p>
   </div>
-  <a class="shot device device-phone" href="/screens/full/tools.png" data-caption="Every command, kept">
-    <img src="/screens/tools.png" alt="Kite on iPhone, showing an expanded command the agent ran" width="276" height="600" loading="lazy">
-  </a>
 </div>
-<p class="pair-note">One app, iPhone and iPad. Every command the agent ran stays in the conversation — open it a week later and it is still there.</p>
-
-<div class="shots">
-  <figure>
-    <a class="shot device" href="/screens/full/list.png" data-caption="Wherever a conversation started"><img src="/screens/list.png" alt="The conversation list grouped by day, each row badged with where it began" width="276" height="600" loading="lazy"></a>
-    <figcaption>Wherever it started</figcaption>
-  </figure>
-  <figure>
-    <a class="shot device" href="/screens/full/search.png" data-caption="Search everything you have asked"><img src="/screens/search.png" alt="Searching across conversations" width="276" height="600" loading="lazy"></a>
-    <figcaption>Search all of it</figcaption>
-  </figure>
-  <figure>
-    <a class="shot device" href="/screens/full/machine.png" data-caption="Every machine you own, one tap apart"><img src="/screens/machine.png" alt="The connections list with several machines, the active one ticked" width="276" height="600" loading="lazy"></a>
-    <figcaption>Keep several machines</figcaption>
-  </figure>
-  <figure>
-    <a class="shot device" href="/screens/full/server.png" data-caption="A server has no screen to scan"><img src="/screens/server.png" alt="Adding a machine by typing its address" width="276" height="600" loading="lazy"></a>
-    <figcaption>Add a server by name</figcaption>
-  </figure>
-  <figure>
-    <a class="shot device" href="/screens/full/models.png" data-caption="Free models, clearly marked"><img src="/screens/models.png" alt="The model picker showing free models badged and paid models priced" width="276" height="600" loading="lazy"></a>
-    <figcaption>Free models, badged</figcaption>
-  </figure>
-  <figure>
-    <a class="shot device" href="/screens/full/tools.png" data-caption="Every command, kept"><img src="/screens/tools.png" alt="A conversation with the agent's commands expanded" width="276" height="600" loading="lazy"></a>
-    <figcaption>Every step, as it happens</figcaption>
-  </figure>
-  <figure>
-    <a class="shot device" href="/screens/full/widget.jpg" data-caption="A widget that opens a new chat, keyboard ready"><img src="/screens/widget.jpg" alt="The Ask your agent widget on the iPhone Home Screen" width="276" height="600" loading="lazy"></a>
-    <figcaption>Ask from your home screen</figcaption>
-  </figure>
+<div class="proof">
+  <a class="shot device" href="/screens/full/models.png" data-caption="Free models, clearly marked"><img src="/screens/full/models.png" alt="The model picker showing free models badged and paid models priced" width="900" height="1956" loading="lazy"></a>
+  <div>
+    <h2>Free models, badged</h2>
+    <p>You know before you send, and your choice is remembered per conversation. Free models change often: when one you are using stops being free, Kite moves you to another free one and says so. It never moves you to a paid one.</p>
+  </div>
 </div>
-<p class="shots-hint">Tap any screen to enlarge</p>
+<div class="proof">
+  <a class="shot device" href="/screens/full/machine.png" data-caption="Every machine you own, one tap apart"><img src="/screens/full/machine.png" alt="The connections list with several machines, the active one ticked" width="900" height="1956" loading="lazy"></a>
+  <div>
+    <h2>More than one machine</h2>
+    <p>A Mac at home and a server that never sleeps: Kite keeps both and switches with a tap, each remembering its own model. Adding a server takes no code and no terminal. Type its name on your tailnet and it hands the phone what it needs.</p>
+  </div>
+</div>
+<p class="shots-hint">Tap a screenshot to enlarge it</p>
+</section>
 
-<h2>Bring your own model</h2>
-<p>The endpoint is a plain text field, and the API key is optional. That means the obvious providers — OpenRouter, Groq, Together, DeepInfra, Nous Portal — and it equally means <strong>a model running on your own computer</strong>, reached from anywhere over your own private network.</p>
-<p>Free models are badged so you know before you send, and your choice is remembered per conversation. Free models change often: when one you are using stops being free, Kite moves you to another free one and says so — it never moves you to a paid one. We never meter or mark up what you send — we are not in the path. You pay your provider directly, or you pay nobody.</p>
-
-<h2>Or your own agent</h2>
+<div class="prose">
+<h2>An agent does the work</h2>
 <p>A chat client answers questions. <strong>Hermes</strong>, the open-source agent from Nous Research, does work — it searches, reads, runs commands, remembers, and touches your actual files. Kite shows every step as it happens and tells you when a long task is finished.</p>
-<p>Run it on your Mac or on a server; Kite connects to either. That is the thing no other client on your phone can offer, and it is why Kite exists.</p>
+<p>Run it on your Mac or on a server; Kite connects to either. That is why Kite exists.</p>
 
 <h2>Connecting is the whole point</h2>
-<p>Every other way of doing this asks you to set up a tunnel, a certificate, or a hostname first. Kite asks you to scan a code. It finds your computer on your network, and away from home it uses your own private network — so your agent is never exposed to the internet.</p>
+<p>To pair with a Mac, you scan a code. Kite finds your computer on your network, and away from home it uses your own private network — so your agent is never exposed to the internet.</p>
+
+<!-- Kept at Jiri's wish; cropped to the part of the screen that has content. -->
+<figure class="ipad">
+  <div class="device"><img src="/screens/ipad/tools.png" alt="Kite on iPad, showing the agent's commands and its answer" width="1050" height="1400" loading="lazy"></div>
+  <figcaption>On iPad too. Every command the agent ran stays in the conversation, so it is still there a week later.</figcaption>
+</figure>
+
+<h2>Or just a model</h2>
+<p>The endpoint is a plain text field, and the API key is optional. That means the obvious providers — OpenRouter, Groq, Together, DeepInfra, Nous Portal — and it equally means <strong>a model running on your own computer</strong>, reached from anywhere over your own private network.</p>
+<p>A model on its own is a plain chat with no memory, tools or access to your files, which is a different thing from an agent. You can switch between the two at any time: they are kept separate, so setting one up never disturbs the other. We never meter or mark up what you send, because we are not in the path. You pay your provider directly, or you pay nobody.</p>
 
 <h2>What it does</h2>
 <ul>
@@ -154,7 +162,6 @@
   <li><strong>Start a chat from your home screen.</strong> A widget on your home screen, and on iPhone your Lock Screen too, opens a new chat with the keyboard ready. It shows no data and makes no network request.</li>
   <li><strong>Know when it’s done.</strong> A notification when a long task finishes, and, on iPhone and iPad, a live view on your Lock Screen while it works.</li>
   <li><strong>Send it anything.</strong> Share a link, a photo or a document from any app straight to your agent. On iPhone and iPad, PDFs are read on the phone itself, including scans; on Android you can share links, text, text files and photos. Photos need a model that can see images; pick one and your agent reads them too.</li>
-  <li><strong>Pick up where you left off.</strong> Conversations are shared with your desktop, your terminal and anything else that talks to your agent.</li>
 </ul>
 
 <!-- ⚠️ No Siri logo, no orb, no Apple imagery. Apple does not license those for
@@ -170,26 +177,10 @@
   <p class="say-note">The answer comes back without the app ever opening. “Send&nbsp;to&nbsp;Kite” hands over a long job instead and notifies you when it lands.</p>
 </div>
 
-<h2>More than one machine</h2>
-<p>A Mac at home and a server that never sleeps: Kite keeps both and switches with a tap, each remembering its own model. Adding a server takes no code and no terminal — type its name on your tailnet and it hands the phone what it needs.</p>
-
 <h2>Your data stays yours</h2>
 <div class="card">
-<p>Your conversations go between your phone and your own computer. None of them passes through us, and there is no account, no analytics and no tracking. The only thing we ever receive is a notification token, so a finished task can buzz your phone — and notifications carry no message content. The <a href="/privacy.html">privacy policy</a> says exactly what that means.</p>
-<p>Notifications carry no message content, only the fact that a reply arrived. See the <a href="/privacy.html">privacy policy</a>, which is short because there is little to describe.</p>
+<p>Your conversations go between your phone and your own computer. None of them passes through us, and there is no account, no analytics and no tracking. The only thing we ever receive is a notification token, so a finished task can buzz your phone. Notifications carry no message content, only the fact that a reply arrived. The <a href="/privacy.html">privacy policy</a> says exactly what that means, and it is short because there is little to describe.</p>
 </div>
-
-<h2>No agent yet?</h2>
-<p>Kite also connects straight to a model — OpenRouter or Nous Portal — using your own API key, with no Hermes agent involved at all. You get a plain chat with no memory, tools or access to your files, which is a different thing from an agent, but it works on its own and it works anywhere. Many of the models are free.</p>
-<p>You can switch between the two at any time. Your agent and your direct connection are kept separate, so setting one up never disturbs the other.</p>
-
-<h2>What you need</h2>
-<ul>
-  <li>An iPhone or iPad, or an Android phone (Android 8 or newer).</li>
-  <li><strong>Somewhere to send your messages.</strong> Any one of: an API key for a hosted provider — <a href="https://openrouter.ai">OpenRouter</a>, Groq, Together, Nous Portal; a model running on your own computer via <a href="https://ollama.com">Ollama</a> or LM Studio, which needs no key at all; or the <a href="https://github.com/NousResearch/hermes-agent">Hermes agent</a>, if you want tools, memory and your files.</li>
-  <li><strong>Only for an agent:</strong> <a href="/download.html">Kite Helper</a> on the machine it runs on, so your phone never holds the agent's key.</li>
-  <li><a href="https://tailscale.com/download">Tailscale</a> on your phone and that machine — needed to reach anything at home from outside, and always needed for a server. Not needed for a hosted provider.</li>
-</ul>
 
 <h2>What it costs</h2>
 <div class="card">
@@ -204,6 +195,7 @@
 </div>
 
 <p class="updated">Kite Agent is on iPhone, iPad and Android. <a href="https://github.com/jirivatka/Kite-Agent-Support/discussions">Join the discussion</a> to ask questions, or <a href="/updates.html">get emailed about new releases</a>.</p>
+</div>
 </main>
 
 <dialog id="lightbox" aria-label="Screenshot viewer">
@@ -281,7 +273,7 @@
 
 
 <footer><div class="wrap">
-<p>© 2026 RedPixl s.r.o. · <a href="/support.html">Support</a> · <a href="/privacy.html">Privacy</a> · <a href="/eula.html">EULA</a></p>
+<p>© 2026 RedPixl s.r.o. · <a href="/download.html">Helper</a> · <a href="/support.html">Support</a> · <a href="/privacy.html">Privacy</a> · <a href="/eula.html">EULA</a></p>
 <p class="fineprint">Kite Agent is an independent client. It is not affiliated with, endorsed by, or sponsored by Nous Research. “Hermes” refers to the open-source Hermes agent and is used here only to describe what Kite connects to. Google Play is a trademark of Google LLC. App Store is a service mark of Apple Inc.</p>
 </div></footer>
 <!-- Cloudflare Web Analytics — cookieless, no cross-site tracking. See /privacy.html -->
