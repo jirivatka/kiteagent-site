@@ -670,8 +670,11 @@ button:disabled { opacity: .6; cursor: default; }
 .intro .cta { justify-content: flex-start; margin: 0; }
 .price { margin: .9rem 0 .2rem; font-weight: 600; font-size: .98rem; text-wrap: balance; }
 .intro-small { margin: 0; color: var(--muted); font-size: .9rem; }
-.intro-shot { justify-self: center; width: min(100%, 25rem); padding: 7px; border-radius: 44px; }
-.intro-shot img { aspect-ratio: 900 / 1240; object-fit: cover; object-position: top; border-radius: 37px; }
+/* The whole phone, never a crop. Its width follows the window height so the
+   full screen fits under the header on a laptop. Corner radii are percentages
+   so they keep the phone's shape at every size. */
+.intro-shot { justify-self: center; width: clamp(17rem, calc((100vh - 11rem) * .46), 21rem); padding: 7px; border-radius: 16% / 7.4%; }
+.intro-shot img { aspect-ratio: 900 / 1956; border-radius: 14% / 6.5%; }
 .paths {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -683,11 +686,11 @@ button:disabled { opacity: .6; cursor: default; }
 .paths h2 { margin: 0 0 .35rem; }
 .paths p { margin: 0; font-size: .95rem; color: var(--muted); }
 .proofs { max-width: 54rem; margin: 1rem auto 0; }
-.proof { display: grid; grid-template-columns: 20rem 1fr; gap: 3rem; align-items: center; margin: 0 0 3rem; }
-.proof:nth-of-type(even) { grid-template-columns: 1fr 20rem; }
+.proof { display: grid; grid-template-columns: 18rem 1fr; gap: 3rem; align-items: center; margin: 0 0 3rem; }
+.proof:nth-of-type(even) { grid-template-columns: 1fr 18rem; }
 .proof:nth-of-type(even) .shot { order: 2; }
-.proof .shot { padding: 6px; border-radius: 34px; }
-.proof .shot img { aspect-ratio: 900 / 1200; object-fit: cover; object-position: top; border-radius: 28px; }
+.proof .shot { padding: 6px; border-radius: 16% / 7.4%; }
+.proof .shot img { aspect-ratio: 900 / 1956; border-radius: 14% / 6.5%; }
 .proof h2 { margin: 0 0 .5rem; font-size: 1.35rem; }
 .proof p { margin: 0; }
 .proofs .shots-hint { margin: 0 0 1rem; }
@@ -697,16 +700,33 @@ button:disabled { opacity: .6; cursor: default; }
 @media (max-width: 760px) {
   .home main.wrap { padding-top: 1.4rem; }
   .intro { grid-template-columns: 1fr; gap: 1.6rem; margin-top: 0; }
-  .intro-shot { width: 100%; max-width: 22.5rem; }
-  .intro-shot img { aspect-ratio: 1; }
+  .intro-shot { width: 100%; max-width: 18rem; }
   .paths { grid-template-columns: 1fr; gap: 1.2rem; }
   .proof, .proof:nth-of-type(even) { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; }
   .proof:nth-of-type(even) .shot { order: 0; }
-  .proof .shot { justify-self: center; width: 100%; max-width: 20rem; }
+  .proof .shot { justify-self: center; width: 100%; max-width: 18rem; }
 }
 @media (max-width: 520px) {
   .intro .cta { flex-direction: column; }
   .intro .cta a { width: 100%; max-width: none; text-align: center; }
   /* Two links stay in the phone header; Helper and Privacy are in the footer. */
   nav a.wide { display: none; }
+}
+
+/* ---- Footer ------------------------------------------------------------- */
+.foot-top { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 1.5rem; }
+.foot-brand .mark { font-size: 1.05rem; }
+.foot-brand p { margin: .5rem 0 0; color: var(--muted); }
+.foot-col p { margin: 0 0 .35rem; color: var(--ink); font-weight: 650; }
+.foot-col ul { list-style: none; margin: 0; padding: 0; }
+.foot-col li { margin: 0; }
+/* A full line each, so a thumb has something to hit. */
+.foot-col a { display: inline-block; padding: .3rem 0; color: var(--muted); text-decoration: none; }
+.foot-col a:hover { color: var(--ink); text-decoration: underline; }
+.foot-copy { margin: 1.75rem 0 .35rem; padding-top: 1.25rem; border-top: 1px solid var(--line); color: var(--muted); }
+footer .fineprint { margin: 0; max-width: 82ch; }
+.home main.wrap { padding-bottom: 3rem; }
+@media (max-width: 640px) {
+  .foot-top { grid-template-columns: repeat(3, 1fr); gap: 1.25rem .75rem; }
+  .foot-brand { grid-column: 1 / -1; }
 }
