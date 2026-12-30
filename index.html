@@ -33,7 +33,7 @@
   "@type": "SoftwareApplication",
   "name": "Kite Agent",
   "applicationCategory": "DeveloperApplication",
-  "operatingSystem": "iOS 17+, Android 8.0+",
+  "operatingSystem": "iOS 17+, watchOS 10+, Android 8.0+",
   "description": "A chat client for iPhone, iPad and Android, for any OpenAI-compatible model endpoint and for the Hermes agent running on your own computer.",
   "url": "https://kiteagent.app/",
   "image": "https://kiteagent.app/icon-512.png",
@@ -55,7 +55,7 @@
   "publisher": { "@type": "Organization", "name": "RedPixl s.r.o." }
 }
 </script>
-<link rel="stylesheet" href="style.css?v=4ba60490">
+<link rel="stylesheet" href="style.css?v=49473aba">
 </head>
 <body class="home">
 <header><div class="wrap">
@@ -73,10 +73,10 @@
       <a class="download" href="https://play.google.com/store/apps/details?id=app.kiteagent.kite">Get it on Google Play</a>
     </p>
     <p class="price">Free for 14 days, then $24.99&nbsp;once. No&nbsp;subscription.</p>
-    <p class="intro-small">iPhone, iPad and Android 8 or newer. <a href="/manual.html">Read the manual</a> or <a href="/updates.html">get release emails</a>.</p>
+    <p class="intro-small">iPhone, iPad, Apple Watch and Android 8 or newer. <a href="/manual.html">Read the manual</a> or <a href="/updates.html">get release emails</a>.</p>
   </div>
-  <a class="shot device intro-shot" href="/screens/full/tools.png" data-caption="Every command, kept">
-    <img src="/screens/full/tools.png" alt="Kite on iPhone, showing the command the agent ran and its answer" width="900" height="1956">
+  <a class="shot device intro-shot" href="/screens/full/chat.png" data-caption="Your agent, working">
+    <img src="/screens/full/chat.png" alt="Kite on iPhone: a question about a kitchen renovation, the steps the agent took, and its answer" width="900" height="1956">
   </a>
 </section>
 
@@ -112,9 +112,46 @@
 
 </div>
 
+<section class="agent" aria-labelledby="agent-h">
+  <h2 id="agent-h">Keep an eye on your agent</h2>
+  <p class="agent-lede">See what it has scheduled and how it is doing. When it asks before running a command, answer from your phone. These work with your own Hermes agent, in a recent version.</p>
+  <div class="agent-grid">
+    <figure>
+      <a class="shot device" href="/screens/full/menu.png" data-caption="Chats, routines and status in one menu"><img src="/screens/full/menu.png" alt="The Kite menu with Chats, Routines, Status and Settings" width="900" height="1956" loading="lazy"></a>
+      <figcaption>Chats, routines and status in one menu</figcaption>
+    </figure>
+    <figure>
+      <a class="shot device" href="/screens/full/routines.png" data-caption="Routines: pause, run or edit them"><img src="/screens/full/routines.png" alt="A list of four routines with their schedules" width="900" height="1956" loading="lazy"></a>
+      <figcaption>Routines: pause, run or edit them</figcaption>
+    </figure>
+    <figure>
+      <a class="shot device" href="/screens/full/status.png" data-caption="Status, with 30 days of usage"><img src="/screens/full/status.png" alt="The Status screen with the agent’s state and a chart of tokens per day" width="900" height="1956" loading="lazy"></a>
+      <figcaption>Status, with 30 days of usage</figcaption>
+    </figure>
+    <figure>
+      <a class="shot device" href="/screens/full/approval.png" data-caption="Allow a command once, or deny it"><img src="/screens/full/approval.png" alt="A request to approve a command, with Deny and Allow once buttons" width="900" height="1956" loading="lazy"></a>
+      <figcaption>Allow a command once, or deny it</figcaption>
+    </figure>
+  </div>
+  <div class="wrist">
+    <div>
+      <h3>On your wrist</h3>
+      <p>Speak a question to your Apple Watch and read the answer there. Your iPhone does the asking, so keep it nearby. Needs watchOS 10 or newer.</p>
+    </div>
+    <figure>
+      <a class="shot watch" href="/screens/watch/ask.png" data-caption="Tap and speak"><img src="/screens/watch/ask.png" alt="Kite on Apple Watch with the Ask your agent field" width="422" height="514" loading="lazy"></a>
+      <figcaption>Tap and speak</figcaption>
+    </figure>
+    <figure>
+      <a class="shot watch" href="/screens/watch/answer.png" data-caption="The answer on your wrist"><img src="/screens/watch/answer.png" alt="Kite on Apple Watch showing train times" width="422" height="514" loading="lazy"></a>
+      <figcaption>The answer on your wrist</figcaption>
+    </figure>
+  </div>
+</section>
+
 <section class="proofs">
 <div class="proof">
-  <a class="shot device" href="/screens/full/list.png" data-caption="Wherever a conversation started"><img src="/screens/full/list.png" alt="The conversation list grouped by day, each row badged with where it began" width="900" height="1956" loading="lazy"></a>
+  <a class="shot device" href="/screens/full/chats.png" data-caption="Wherever a conversation started"><img src="/screens/full/chats.png" alt="The conversation list grouped by day, each row badged with where it began" width="900" height="1956" loading="lazy"></a>
   <div>
     <h2>Pick up where you left off</h2>
     <p>Conversations are shared with your desktop, your terminal and anything else that talks to your agent, and you can search all of them.</p>
@@ -270,7 +307,7 @@
 <div class="foot-top">
   <div class="foot-brand">
     <a class="mark" href="/"><img src="/icon-96.png" alt="" width="32" height="32">Kite Agent</a>
-    <p>For iPhone, iPad and Android.</p>
+    <p>For iPhone, iPad, Apple Watch and Android.</p>
   </div>
   <div class="foot-col">
     <p>Help</p>

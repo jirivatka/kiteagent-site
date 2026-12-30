@@ -730,3 +730,24 @@ footer .fineprint { margin: 0; max-width: 82ch; }
   .foot-top { grid-template-columns: repeat(3, 1fr); gap: 1.25rem .75rem; }
   .foot-brand { grid-column: 1 / -1; }
 }
+
+/* ---- Keep an eye on your agent (1.4) ------------------------------------ */
+.agent { max-width: 60rem; margin: 0 auto 4rem; text-align: center; }
+.agent h2 { margin: 0 0 .5rem; font-size: 1.6rem; }
+.agent-lede { max-width: 36rem; margin: 0 auto; color: var(--muted); text-wrap: pretty; }
+.agent figure { margin: 0; }
+.agent figcaption { margin-top: .7rem; font-size: .85rem; line-height: 1.35; color: var(--muted); text-wrap: balance; }
+.agent-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; margin: 2rem 0 3rem; }
+.agent-grid .shot { border-radius: 16% / 7.4%; }
+.agent-grid .shot img { aspect-ratio: 900 / 1956; border-radius: 14% / 6.5%; }
+.wrist { display: grid; grid-template-columns: 1fr 10rem 10rem; gap: 2rem; align-items: center; max-width: 46rem; margin: 0 auto; }
+.wrist > div { text-align: left; }
+.wrist h3 { margin: 0 0 .4rem; font-size: 1.2rem; }
+.wrist p { margin: 0; }
+.watch { padding: 9px; border-radius: 30% / 25%; background: #101115; box-shadow: 0 0 0 2px #7d828e, 0 10px 28px rgb(0 0 0 / .18); }
+.watch img { display: block; width: 100%; height: auto; border-radius: 22% / 18%; }
+@media (max-width: 760px) {
+  .agent-grid { grid-template-columns: repeat(2, 1fr); gap: 1.25rem .9rem; }
+  .wrist { grid-template-columns: 1fr 1fr; gap: 1.25rem; max-width: 24rem; }
+  .wrist > div { grid-column: 1 / -1; text-align: center; }
+}
