@@ -42,6 +42,7 @@
 <a href="#using">Everyday use</a> ·
 <a href="#routines">Routines</a> ·
 <a href="#status">Status</a> ·
+<a href="#integrations">Integrations</a> ·
 <a href="#connections">More than one machine</a> ·
 <a href="#siri">Siri</a> ·
 <a href="#widget">Widget</a> ·
@@ -167,7 +168,7 @@ bash install-hermes-server.sh</code></pre>
 </div>
 <ul>
   <li><strong>Times are on your agent’s clock</strong>, the time zone of the computer it runs on, which may not be your phone’s.</li>
-  <li><strong>Where the answer goes.</strong> A routine made in Kite keeps its answer on your agent’s computer. Kite shows when a routine ran and whether it worked, not the answer itself. Editing never changes where an answer goes, so a routine you set up elsewhere to deliver to, say, Telegram keeps doing so.</li>
+  <li><strong>Where the answer goes.</strong> <em>Send the answer to</em> in the routine’s form is either your agent’s computer, which is the default, or Telegram, Discord, Slack, Signal, email or WhatsApp. Your agent must already have that service set up with a home channel, or the run is marked <em>delivery failed</em>; <em>Run now</em> is a quick way to test it. An answer kept on the agent’s computer is not shown in Kite, only when the routine ran and whether it worked. A destination you set up elsewhere stays as it is unless you pick another.</li>
   <li><strong>If your agent refuses</strong> a schedule or a prompt, Kite shows its message under the form so you can fix it.</li>
 </ul>
 
@@ -176,12 +177,20 @@ bash install-hermes-server.sh</code></pre>
 <ul>
   <li><strong>Agent.</strong> Whether it is running, or <em>Working on 1 thing now</em>, the Hermes version if your agent reports one, and the model it is set to.</li>
   <li><strong>Today, on the agent.</strong> Requests, tokens, and how long the slowest 5% took.</li>
-  <li><strong>Usage.</strong> Today, the last 7 days and the last 30 days: how many chats, how many tokens in and out, and a cost if Hermes reports one (it is Hermes’s own estimate). Below that, where the use came from — Kite, your routines, Telegram, the terminal.</li>
+  <li><strong>Usage.</strong> Today, the last 7 days and the last 30 days: how many chats, how many tokens in and out, and a cost if Hermes reports one (it is Hermes’s own estimate). A bar chart shows tokens per day, with today highlighted. Below that, where the use came from — Kite, your routines, Telegram, the terminal.</li>
 </ul>
 <div class="card">
 <p><strong>⚠️ “Today, on the agent” counts less than Usage does, and can read zero.</strong> It counts only the chats and runs sent to your agent through its API, such as from Kite. Routines, Telegram and the agent’s own terminal are not in it, and it starts again from zero each day and whenever your agent restarts. <em>Usage</em> is the figure for how much your agent was used.</p>
 </div>
 <p>Usage is worked out from your agent’s latest 200 conversations, and a conversation counts on the day it was last active. If those 200 do not reach back 30 days, the screen says so and the 30-day figure may be higher than shown. An older Hermes that does not report its own status says that instead, and Usage still shows.</p>
+
+<h2 id="integrations">Integrations</h2>
+<p><em>Settings → Integrations</em> shows the integrations (MCP servers) your agent has set up and the ones available to add. It appears only when you are talking to an agent.</p>
+<ul>
+  <li><strong>It needs the Hermes dashboard</strong>, a separate program from your agent (<code>hermes dashboard</code>). The first time, give Kite its address on your tailnet or home network and its session token. Kite keeps both in the Keychain on iPhone, or encrypted on Android, for that agent only.</li>
+  <li><strong>Test</strong> asks the dashboard to connect to an integration, list its tools and disconnect. For an integration that is a program, this starts it on your agent’s computer.</li>
+  <li><strong>Read-only.</strong> Add, switch off or remove an integration on the computer where your agent runs.</li>
+</ul>
 
 <h2 id="siri">Siri and Shortcuts</h2>
 <p>Kite answers Siri without opening. Say <strong>“Ask Kite”</strong>, then your question; it goes to whichever connection Kite is currently pointed at, waits for the reply, and hands it back to Siri. Ask your agent whether the build passed while you are walking to the car, and you never touch the phone.</p>
